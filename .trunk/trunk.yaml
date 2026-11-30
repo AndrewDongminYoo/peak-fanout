@@ -35,7 +35,7 @@ lint:
     - taplo
   enabled:
     - checkov@3.4.11
-    - eslint@10.15.0
+    - eslint@10.16.0
     - git-diff-check
     - markdownlint@0.50.1
     - oxipng@10.2.1
