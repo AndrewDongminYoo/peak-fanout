@@ -24,7 +24,7 @@
     "drizzle-orm": "^0.45.4",
     "elysia": "^1.4.32",
     "expo-server-sdk": "^7.2.0",
-    "jose": "^6.2.18"
+    "jose": "^6.3.0"
   },
   "devDependencies": {
     "@types/bun": "^1.4.5",
