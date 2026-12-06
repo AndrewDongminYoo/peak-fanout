@@ -41,3 +41,6 @@ jobs:
       - run: bun install --frozen-lockfile
       - uses: trunk-io/trunk-action/setup@e1234e67a86010d61ddac8d8ebf4b783e2ffd2fa # v2.0.0
       - run: $TRUNK_PATH check --all --no-progress --no-fix
+        env:
+          # pinact upgrade lists action tags through the GitHub API; unauthenticated calls share a 60/h limit per runner IP.
+          GITHUB_TOKEN: ${{ github.token }}
