@@ -32,6 +32,7 @@ lint:
     - shfmt
     - taplo
   enabled:
+    - actionlint@1.7.12
     - checkov@3.4.14
     - eslint@10.16.0
     - git-diff-check
@@ -43,6 +44,7 @@ lint:
     - svgo@4.1.0
     - trivy@0.77.0
     - trufflehog@3.100.1
+    - yamllint@1.38.0
   ignore:
     - linters: [ALL]
       paths:
