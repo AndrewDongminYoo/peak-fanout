@@ -20,10 +20,10 @@
   },
   "dependencies": {
     "drizzle-orm": "^0.45.4",
-    "postgres": "^3.4.10"
+    "postgres": "^3.4.11"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.5",
+    "@types/bun": "^1.5.0",
     "drizzle-kit": "^0.31.11",
     "typescript": "~6.0.3"
   }
